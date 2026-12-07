@@ -1,0 +1,30 @@
+# Allow only the files needed to build DockGuard.
+*
+!package.json
+!package-lock.json
+!index.html
+!vite.config.ts
+!tsconfig.json
+!tsconfig.app.json
+!tsconfig.node.json
+!src
+!src/**
+!public
+!public/**
+!backend
+!backend/*.py
+
+# Exclude common secrets and local artifacts even inside allowed directories.
+**/.env
+**/.env.*
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+**/*.jks
+**/*.keystore
+**/.git
+**/node_modules
+**/__pycache__
+**/*.pyc
+**/.DS_Store
